@@ -60,9 +60,9 @@ Setiap gigitan adalah bentuk cinta — karena kebahagiaan bisa dimulai dari dona
 
 ## 📞 Kontak
 
-📍 **Alamat:** Jl. [Nama Jalan], [Kota]  
-📱 **WhatsApp:** [Nomor WA aktif]  
-🌐 **Website:** [https://queenofnjajan.com](https://queenofnjajan.com)
+📍 **Alamat:** Kota Surabaya
+📱 **WhatsApp:** - 
+🌐 **Website:** -
 
 ---
 
